@@ -49,7 +49,7 @@ I'm a passionate software developer with experience in full-stack development an
 
 ### 🎓 Education & Certifications
 
-- 📚 BSc in Computer Science - Estácio de Sá University *(Expected 2027)*
+- 📚 BSc in Computer Engineering
 
 ---
 
