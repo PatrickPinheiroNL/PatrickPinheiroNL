@@ -1,7 +1,8 @@
-# Hi there! I'm Patrick Pinheiro 👋
+# Hi there! I'm Patrick👋
 
+📍 Hilversum, Netherlands
   **DevOps & Cloud Engineering Intern**  
- 📍 Hilversum, Netherlands
+ 
 
 ---
 
