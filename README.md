@@ -72,7 +72,7 @@ I'm passionate about building reliable, scalable, and efficient solutions while 
 
 ## 📚 Certifications in Progress
 
-- AWS Certified Cloud Practitioner
+- Microsoft Azure AZ-900
 
 ---
 
